@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.5)
+project( FaceDetect )
+find_package( OpenCV REQUIRED )
+include_directories( ${OpenCV_INCLUDE_DIRS} )
+add_executable( FaceDetect FaceDetect.cpp )
+target_link_libraries( FaceDetect ${OpenCV_LIBS} )
